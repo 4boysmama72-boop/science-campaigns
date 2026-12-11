@@ -1971,51 +1971,23 @@ const CONTENT = {
 
         // -- DAY 12 -- GRAPH . Histogram 1 . Uniform Distribution ----
         {
-          day:12, type:'graph', isReveal:false, showHistogramReveal:'moon',
+          day:12, type:'graph', isReveal:false, showHistogramReveal:'moon', histogramSteps:{edges:[[0,25],[26,50],[51,75],[76,100]],unit:'%',yMax:8,example:2,xTitle:'Moon illumination % (bins)',predictHint:'Will it be tallest in the middle? Tallest at the ends? About the same height everywhere?'},
           legLabel:'Leg 2 . Earth, Moon & Seasons',
           legTitle:'A New Graph Type -- And a Shape That Surprises People',
-          gaia:'I have been logging the Moon\'s illumination percentage -- how much of the Moon\'s lit face is visible from Earth -- every day for 87 days. Three complete lunar cycles. I want to show the crew this data as a histogram.\n\nA histogram is a new graph type. It looks like a bar graph, but it works differently. On a bar graph, each bar represents a category -- like a month, or a planet, or a hemisphere. On a histogram, each bar represents a range of values -- called a bin. The width of each bin is equal. The height of each bar shows how many data points fell into that range.\n\nBefore I show you the histogram, I want the crew to make a prediction. We have 87 observations. The illumination goes from 0% to 100%. If you sorted all 87 values into 8 equal bins, what shape would you expect the histogram to be? Taller in the middle? Taller at the ends? All the same height? Make your prediction first. Then we build it.',
-          scenario:'I am displaying the 87-day illumination log as raw data cards. The values range from 1 to 99. The crew\'s task: sort them into 8 bins and build the histogram on paper before I reveal the shape.\n\nA histogram asks: how often does each range of values appear? That is a different question from a bar graph, which asks: how big is each category? Learn to tell them apart by asking what each bar represents -- a category or a range. And remember: histogram bars always touch. Bar graph bars do not have to. That visual difference is not an accident. It tells you something about the data.',
+          gaia:'I have been logging the Moon\'s illumination percentage -- how much of the Moon\'s lit face is visible from Earth -- every day for 87 days. Three complete lunar cycles. Today I pulled 20 of those observations. I want to show the crew this data as a histogram.\n\nA histogram is a new graph type. It looks like a bar graph, but it works differently. On a bar graph, each bar represents a category -- like a month, or a planet, or a hemisphere. On a histogram, each bar represents a range of values -- called a bin. The width of each bin is equal. The height of each bar shows how many data points fell into that range.\n\nBefore I show you the histogram, I want the crew to make a prediction. We have 20 observations. The illumination goes from 0% to 100%. If you sorted all 20 values into 4 equal bins, what shape would you expect the histogram to be? Taller in the middle? Taller at the ends? All the same height? Make your prediction first. Then we build it.',
+          scenario:'I am displaying 20 of my illumination observations as raw data cards. The values range from 4 to 96. The crew\'s task: predict the shape, sort all 20 values into 4 bins with tally marks, check your tally, then draw the histogram. Follow the steps below the data.\n\nA histogram asks: how often does each range of values appear? That is a different question from a bar graph, which asks: how big is each category? Learn to tell them apart by asking what each bar represents -- a category or a range. And remember: histogram bars always touch. Bar graph bars do not have to. That visual difference is not an accident. It tells you something about the data.',
           rawDataOnly:true,
           graphData:{
-            title:'Moon Illumination % -- 87 Daily Observations (3 Complete Lunar Cycles)',
-            teacherNote:'Students build a histogram on paper using the 87 data values. The 8 bins are: 0-12, 13-25, 26-37, 38-50, 51-62, 63-75, 76-87, 88-100. Each bin should have approximately 10-11 values -- producing a roughly uniform (flat) distribution. CRITICAL teaching point: histogram bars MUST touch each other because the bins are continuous ranges, not separate categories. This is the most common student error. After students build on paper, discuss the shape as a class. The uniformity IS the finding -- every phase is equally common. Bimodal is enrichment only -- do not assess.',
+            title:'Moon Illumination % -- 20 Observations (Pulled from 3 Complete Lunar Cycles)',
+            teacherNote:'Students predict the shape, sort all 20 values into the 4 bins with tally marks, check their tally (first reveal button), draw the histogram from the Step 5 instructions (bars 1-2 are drawn as an example), then check the finished graph (second reveal button). All steps are on the student screen. The 4 bins are: 0-25, 26-50, 51-75, 76-100. Each bin has exactly 5 values -- producing a flat (uniform) distribution. CRITICAL teaching point: histogram bars MUST touch each other because the bins are continuous ranges, not separate categories. This is the most common student error. After students build on paper, discuss the shape as a class. The uniformity IS the finding -- every phase is equally common. Bimodal is enrichment only -- do not assess.',
             bars:[
-              {label:'1', value:1},{label:'4', value:4},{label:'7', value:7},
-              {label:'11', value:11},{label:'14', value:14},{label:'18', value:18},
-              {label:'21', value:21},{label:'25', value:25},{label:'28', value:28},
-              {label:'32', value:32},{label:'35', value:35},{label:'39', value:39},
-              {label:'42', value:42},{label:'46', value:46},{label:'49', value:49},
-              {label:'3', value:3},{label:'6', value:6},{label:'10', value:10},
-              {label:'13', value:13},{label:'17', value:17},{label:'20', value:20},
-              {label:'24', value:24},{label:'27', value:27},{label:'31', value:31},
-              {label:'34', value:34},{label:'38', value:38},{label:'41', value:41},
-              {label:'45', value:45},{label:'48', value:48},{label:'52', value:52},
-              {label:'2', value:2},{label:'5', value:5},{label:'9', value:9},
-              {label:'12', value:12},{label:'16', value:16},{label:'19', value:19},
-              {label:'23', value:23},{label:'26', value:26},{label:'30', value:30},
-              {label:'33', value:33},{label:'37', value:37},{label:'40', value:40},
-              {label:'44', value:44},{label:'47', value:47},{label:'51', value:51},
-              {label:'55', value:55},{label:'58', value:58},{label:'62', value:62},
-              {label:'65', value:65},{label:'69', value:69},{label:'72', value:72},
-              {label:'76', value:76},{label:'79', value:79},{label:'83', value:83},
-              {label:'86', value:86},{label:'90', value:90},{label:'93', value:93},
-              {label:'54', value:54},{label:'57', value:57},{label:'61', value:61},
-              {label:'64', value:64},{label:'68', value:68},{label:'71', value:71},
-              {label:'75', value:75},{label:'78', value:78},{label:'82', value:82},
-              {label:'85', value:85},{label:'89', value:89},{label:'92', value:92},
-              {label:'97', value:97},{label:'99', value:99},{label:'96', value:96},
-              {label:'53', value:53},{label:'56', value:56},{label:'60', value:60},
-              {label:'63', value:63},{label:'67', value:67},{label:'70', value:70},
-              {label:'74', value:74},{label:'77', value:77},{label:'81', value:81},
-              {label:'84', value:84},{label:'88', value:88},{label:'91', value:91},{label:'95', value:95},
-              {label:'30', value:30},{label:'80', value:80}
+              {label:'58', value:58},{label:'19', value:19},{label:'92', value:92},{label:'31', value:31},{label:'4', value:4},{label:'71', value:71},{label:'45', value:45},{label:'85', value:85},{label:'23', value:23},{label:'66', value:66},{label:'38', value:38},{label:'96', value:96},{label:'11', value:11},{label:'52', value:52},{label:'79', value:79},{label:'27', value:27},{label:'74', value:74},{label:'88', value:88},{label:'8', value:8},{label:'49', value:49}
             ],
             yLabel:'Moon Illumination %',
             graphAnswers:[
               {q:'Histogram vs bar graph', a:'On a bar graph, each bar is a category (a month, a planet, a hemisphere). Bars do not have to touch because the categories are separate. On a histogram, each bar is a RANGE of values (0-12%, 13-25%, etc.). The bars MUST touch because the ranges are continuous -- there is no gap between 12% and 13%. The touching bars are the visual signal that this is a histogram.'},
-              {q:'Bin counts', a:'Each bin should have approximately 10-11 values. Bin 1 (0-12%): ~11 values. Bin 2 (13-25%): ~11. Bin 3 (26-37%): ~11. Bin 4 (38-50%): ~11. Bin 5 (51-62%): ~11. Bin 6 (63-75%): ~11. Bin 7 (76-87%): ~11. Bin 8 (88-100%): ~11. All bars are approximately the same height.'},
-              {q:'Distribution shape', a:'Uniform -- all bars are approximately the same height. No bin has significantly more or fewer values than any other. This means no illumination level is more common than any other. Every phase appears equally across 87 days. This is called a uniform distribution.'},
+              {q:'Bin counts', a:'Bin 1 (0-25%): 5 values. Bin 2 (26-50%): 5. Bin 3 (51-75%): 5. Bin 4 (76-100%): 5. Total: 20. All four bars are the same height.'},
+              {q:'Distribution shape', a:'Uniform -- all bars are approximately the same height. No bin has significantly more or fewer values than any other. This means no illumination level is more common than any other. Every phase appears equally across the observations. This is called a uniform distribution.'},
               {q:'Trend description', a:'No trend -- the data is flat. There is no increase, no decrease, no peak, no valley. When asked to describe the trend in a uniform histogram, the correct answer is: no trend, or uniform distribution. The data does not favor any range over another.'},
               {q:'Why uniform makes sense', a:'The Moon moves through its cycle at a consistent rate -- about 3.4% per day. It does not slow down near full moon or speed up near new moon. A consistent cycle produces data that spreads evenly across all values. Uniform shape = consistent cycle.'},
               {q:'Enrichment - bimodal preview', a:'Some distributions have TWO clusters instead of being flat. These are called bimodal distributions. A bimodal histogram has two tall sections with a valley between them. The tidal data the crew will examine in Day 15 produces this shape -- because tides have predictable highs AND predictable lows. Not assessed -- but worth knowing the name.'}
@@ -2024,12 +1996,12 @@ const CONTENT = {
           gaiaGraphNote:'"The bars on a histogram touch each other. This is not a mistake and it is not optional. It is the visual signal that the x-axis represents a continuous range, not separate categories. When you see bars that touch, you are reading a histogram. When you see gaps between bars, you are reading a bar graph. That visual difference carries meaning. Do not ignore it.\n\nNow look at the shape of your completed histogram. All bars approximately equal height. This is called a uniform distribution. It is the shape you get when no value is more common than any other. The Moon does not have a favorite phase -- its orbit is consistent. The uniform shape tells you that. Naming the trend here: there is no trend. Flat is the finding."',
           graphQuestions:[
             '1. What is the difference between a histogram and a bar graph? Name two specific differences -- one about what the bars represent, and one about whether the bars touch.',
-            '2. Sort the 87 data values into 8 bins: 0-12, 13-25, 26-37, 38-50, 51-62, 63-75, 76-87, 88-100. Count the values in each bin and build your histogram on paper. Remember: bars must touch.',
+            '2. Follow Steps 1-5 on the screen. Sort all 20 values into the 4 bins with tally marks, check your tally, then draw your histogram. Remember: bars must touch.',
             '3. Describe the shape of the histogram and name the trend. Is it increasing? Decreasing? Clustered in the middle? Or something else? Use the word uniform in your answer.',
-            '4. Why does a consistent, continuous cycle produce a uniform distribution? What would have to be true about the Moon\'s orbit for the histogram to have a cluster near 100% (full moon)?',
-            '5. Look back at the daylight data from Day 3. If you made a histogram of those 12 values, where would the bars be tallest -- near 9 hours, near 15 hours, or near 12 hours? How would that shape be different from today\'s Moon histogram, and why?'
+            '4. Look at your finished histogram. Is any bin much taller or shorter than the others? What does that tell you about how often each amount of Moon illumination shows up?',
+            '5. Look back at the prediction you wrote at the start. Was it right? What shape did you expect, and what shape did you get?'
           ],
-          shortDayNote:'Short day: Do questions 1 and 2 only. Building the histogram from raw data is the core skill. Describe the shape verbally as a class. Save questions 3-5 for warm-up next class.',
+          shortDayNote:'Short day: Do questions 1 and 2 only. Building the histogram from raw data is the core skill. Describe the shape verbally as a class. Save questions 3-5 for warm-up next class. Optional discussion (not on the student screen): why does a steady cycle produce a uniform shape, and what would a cluster near 100% mean? Also: how would a histogram of the Day 3 daylight data look different?',
           noChoice:true
         },
 
@@ -2068,75 +2040,43 @@ const CONTENT = {
           vocabFocus:['tide','spring tide','neap tide','eclipse','umbra','penumbra','significant'],
           spiralReview:'From Day 13: eclipses occur when Sun, Moon, and Earth align. Spring tides occur when Sun, Moon, and Earth align. Same geometry, two different effects. The eclipse is about shadows. The spring tide is about combined gravitational force. Same orbital positions. Different phenomena. Same cause.',
           noChoice:true,
-          bridgeToNext:'Tomorrow: GAIA has 33 days of tidal height data from a coastal Earth monitoring station. The crew will build a second histogram -- same tool as Day 12, but the shape will be completely different. Make your prediction before next class: will tidal height data look uniform like the Moon phase data, or will it cluster somewhere? Where?'
+          bridgeToNext:'Tomorrow: GAIA has 24 tidal height measurements -- one every six hours for six days -- from a coastal Earth monitoring station. The crew will build a second histogram -- same tool as Day 12, but the shape will be completely different. Make your prediction before next class: will tidal height data look uniform like the Moon phase data, or will it cluster somewhere? Where?'
         },
 
         // -- DAY 15 -- GRAPH . Histogram 2 . Bimodal Distribution -----
         {
-          day:15, type:'graph', isReveal:false, showHistogramReveal:'tide',
+          day:15, type:'graph', isReveal:false, showHistogramReveal:'tide', histogramSteps:{edges:[[0,50],[51,100],[101,150],[151,200],[201,250],[251,300]],unit:' cm',yMax:8,example:0,xTitle:'Tidal height in cm (bins)',predictHint:'Will it be flat like the Moon histogram? Tallest in the middle? Or something else?'},
           legLabel:'Leg 2 . Earth, Moon & Seasons',
           legTitle:'Same Tool. Completely Different Story.',
-          gaia:'Two days ago the crew built a histogram of Moon illumination data. The shape was uniform -- all bars approximately equal height. Every illumination level was equally common because the Moon moves through its cycle at a consistent rate.\n\nToday I have 33 days of tidal height measurements from a coastal monitoring station on Earth. 132 measurements -- four per day, one every six hours, recording the height of the ocean at that location.\n\nBefore I give you the data: what is your prediction? Tides have high tides and low tides, repeating twice per day. If you recorded tidal heights every six hours for 33 days, which heights would appear most often? Write your prediction before looking at the data. The shape of this histogram is going to surprise at least some of you.',
-          scenario:'I am displaying 132 tidal height measurements in centimeters, ranging from 18 cm (about 7 inches) to 312 cm (about 10 feet). The crew\'s task: sort the values into 8 bins and build the histogram on paper.\n\nA histogram is still a histogram. The steps are the same as Day 12. Divide the range into equal bins. Count how many values fall in each bin. Draw bars that touch. Read the shape and name the trend. The tool is identical. What changes is what the shape tells you -- and this shape is going to tell a very different story than the Moon phase data did.',
+          gaia:'Two days ago the crew built a histogram of Moon illumination data. The shape was uniform -- all bars approximately equal height. Every illumination level was equally common because the Moon moves through its cycle at a consistent rate.\n\nToday I have 6 days of tidal height measurements from a coastal monitoring station on Earth. 24 measurements -- four per day, one every six hours, recording the height of the ocean at that location.\n\nBefore I give you the data: what is your prediction? Tides have high tides and low tides, repeating twice per day. If you recorded tidal heights every six hours for 6 days, which heights would appear most often? Write your prediction before looking at the data. The shape of this histogram is going to surprise at least some of you.',
+          scenario:'I am displaying 24 tidal height measurements in centimeters, ranging from 18 cm (about 7 inches) to 298 cm (almost 10 feet). The crew\'s task: predict the shape, sort all 24 values into 6 bins with tally marks, check your tally, then draw the histogram. Follow the steps below the data.\n\nA histogram is still a histogram. The steps are the same as Day 12. Divide the range into equal bins. Count how many values fall in each bin. Draw bars that touch. Read the shape and name the trend. The tool is identical. What changes is what the shape tells you -- and this shape is going to tell a very different story than the Moon phase data did.',
           rawDataOnly:true,
           graphData:{
-            title:'Tidal Height (cm) -- 132 Measurements Over 33 Days (Every 6 Hours)',
+            title:'Tidal Height (cm) -- 24 Measurements Over 6 Days (Every 6 Hours)',
             unitNote:'100 cm is about 39 inches, a little over 3 feet.',
-            teacherNote:'Students build histogram on paper. Bins: 0-40cm, 41-80, 81-120, 121-160, 161-200, 201-240, 241-280, 281-320. Distribution is bimodal -- tall bars at the low end (0-80cm, low tides) and tall bars at the high end (241-320cm, high tides), with shorter bars in the middle. The ocean moves quickly through middle heights but spends time at the highs and lows. Bimodal is ENRICHMENT vocabulary -- not assessed. Core lesson: same histogram tool, completely different shape, because the data is measuring a different phenomenon. The contrast with the uniform Moon histogram is the whole point.',
+            teacherNote:'Students predict, sort all 24 values into 6 bins with tally marks, check their tally (first reveal button), draw the histogram from the Step 5 instructions (no example bars this time), then check the finished graph (second reveal button). Bins: 0-50 cm, 51-100, 101-150, 151-200, 201-250, 251-300. Counts: 7, 4, 1, 2, 4, 6. Distribution is bimodal -- tall bars at the low end (0-50 cm, low tides) and at the high end (201-300 cm, high tides), with shorter bars in the middle. The ocean moves quickly through middle heights but spends time at the highs and lows. Bimodal is ENRICHMENT vocabulary -- not assessed. Core lesson: same histogram tool, completely different shape, because the data is measuring a different phenomenon. The contrast with the uniform Moon histogram is the whole point.',
             bars:[
-              {label:'22', value:22},{label:'31', value:31},{label:'19', value:19},{label:'28', value:28},
-              {label:'35', value:35},{label:'24', value:24},{label:'18', value:18},{label:'33', value:33},
-              {label:'27', value:27},{label:'21', value:21},{label:'30', value:30},{label:'25', value:25},
-              {label:'38', value:38},{label:'23', value:23},{label:'29', value:29},{label:'20', value:20},
-              {label:'34', value:34},{label:'26', value:26},{label:'32', value:32},{label:'37', value:37},
-              {label:'55', value:55},{label:'62', value:62},{label:'48', value:48},{label:'71', value:71},
-              {label:'58', value:58},{label:'44', value:44},{label:'67', value:67},{label:'53', value:53},
-              {label:'75', value:75},{label:'49', value:49},{label:'60', value:60},{label:'43', value:43},
-              {label:'105', value:105},{label:'118', value:118},{label:'92', value:92},{label:'130', value:130},
-              {label:'97', value:97},{label:'112', value:112},{label:'88', value:88},{label:'124', value:124},
-              {label:'143', value:143},{label:'157', value:157},{label:'138', value:138},{label:'162', value:162},
-              {label:'149', value:149},{label:'155', value:155},{label:'141', value:141},{label:'160', value:160},
-              {label:'152', value:152},{label:'147', value:147},{label:'158', value:158},{label:'144', value:144},
-              {label:'175', value:175},{label:'168', value:168},{label:'183', value:183},{label:'171', value:171},
-              {label:'179', value:179},{label:'165', value:165},{label:'188', value:188},{label:'172', value:172},
-              {label:'258', value:258},{label:'271', value:271},{label:'245', value:245},{label:'283', value:283},
-              {label:'262', value:262},{label:'249', value:249},{label:'277', value:277},{label:'255', value:255},
-              {label:'268', value:268},{label:'241', value:241},{label:'274', value:274},{label:'259', value:259},
-              {label:'288', value:288},{label:'295', value:295},{label:'302', value:302},{label:'284', value:284},
-              {label:'298', value:298},{label:'291', value:291},{label:'306', value:306},{label:'287', value:287},
-              {label:'309', value:309},{label:'293', value:293},{label:'299', value:299},{label:'312', value:312},
-              {label:'285', value:285},{label:'303', value:303},{label:'296', value:296},{label:'289', value:289},
-              {label:'56', value:56},{label:'63', value:63},{label:'47', value:47},{label:'70', value:70},
-              {label:'52', value:52},{label:'66', value:66},{label:'41', value:41},{label:'73', value:73},
-              {label:'264', value:264},{label:'278', value:278},{label:'251', value:251},{label:'269', value:269},
-              {label:'256', value:256},{label:'272', value:272},{label:'247', value:247},{label:'261', value:261},
-              {label:'19', value:19},{label:'26', value:26},{label:'33', value:33},{label:'22', value:22},
-              {label:'28', value:28},{label:'35', value:35},{label:'21', value:21},{label:'30', value:30},
-              {label:'286', value:286},{label:'293', value:293},{label:'301', value:301},{label:'308', value:308},
-              {label:'290', value:290},{label:'297', value:297},{label:'283', value:283},{label:'295', value:295},
-              {label:'46', value:46},{label:'59', value:59},{label:'53', value:53},{label:'68', value:68},
-              {label:'42', value:42},{label:'61', value:61},{label:'50', value:50},{label:'74', value:74},
-              {label:'263', value:263},{label:'276', value:276},{label:'250', value:250},{label:'271', value:271}
+              {label:'255', value:255},{label:'34', value:34},{label:'214', value:214},{label:'18', value:18},{label:'291', value:291},{label:'62', value:62},{label:'41', value:41},{label:'277', value:277},{label:'163', value:163},{label:'27', value:27},{label:'238', value:238},{label:'298', value:298},{label:'46', value:46},{label:'88', value:88},{label:'229', value:229},{label:'122', value:122},{label:'268', value:268},{label:'23', value:23},{label:'185', value:185},{label:'284', value:284},{label:'75', value:75},{label:'38', value:38},{label:'246', value:246},{label:'94', value:94}
             ],
             yLabel:'Tidal Height (cm)',
             graphAnswers:[
-              {q:'Bin counts (approximate)', a:'Bin 1 (0-40 cm): 28 values. Bin 2 (41-80 cm): 28. Bin 3 (81-120 cm): 6. Bin 4 (121-160 cm): 13. Bin 5 (161-200 cm): 9. Bin 6 (201-240 cm): 0 (an empty bin -- the bar has no height, but the bars still touch). Bin 7 (241-280 cm): 23. Bin 8 (281-320 cm): 25. Two tall clusters at the ends, shorter bars in the middle. Total: 132 values.'},
+              {q:'Bin counts', a:'Bin 1 (0-50 cm): 7 values. Bin 2 (51-100 cm): 4. Bin 3 (101-150 cm): 1. Bin 4 (151-200 cm): 2. Bin 5 (201-250 cm): 4. Bin 6 (251-300 cm): 6. Total: 24 values. Two tall groups at the ends, short bars in the middle.'},
               {q:'Shape and trend', a:'Two clusters -- one at the low end (0-80cm) and one at the high end (241-320cm). The middle bins are shorter. The trend is NOT uniform. The data clusters at two extremes. Enrichment: this shape with two distinct clusters is called bimodal -- bi means two, modal means peak or most common. Not assessed, but worth knowing.'},
               {q:'Why two clusters', a:'Tides spend more time at high tide and low tide than at middle heights. The ocean rises and falls relatively quickly through the middle heights. It lingers at the extremes. So more measurements land in the high and low bins -- the tide is at those heights longer each day.'},
               {q:'Comparison to Moon histogram', a:'Moon phase histogram: uniform -- all bars equal, no trend. Tidal histogram: two clusters at extremes, shorter middle. Both are histograms. Both involve the Earth-Moon system. Completely different shapes because the data measures different things. A consistent cycle produces uniform. A system with two distinct states produces clusters.'},
-              {q:'Spring and neap connection', a:'The data includes both spring tides (more extreme -- higher highs, lower lows) and neap tides (less extreme). Spring tides push values into the highest and lowest bins. Neap tides produce values closer to the middle. This is why the histogram is spread across a range rather than two perfect spikes -- the tidal maximum varies with the Moon\'s phase cycle.'},
+              {q:'Optional - spring and neap tides', a:'Six days of data is a small sample. Over a longer record, the tides get higher and lower (spring tides) and then less extreme (neap tides) as the Moon moves through its phases. That spreads the values out more. Optional discussion only -- not on the student screen.'},
               {q:'Enrichment - bimodal', a:'Bimodal distributions appear whenever a system has two distinct states it tends to occupy. Tides: high and low. Body temperature: healthy range and fever. Commute times: before rush hour and during. Any time data has two natural modes -- two most-common values -- the histogram shows two peaks with a valley between them.'}
             ]
           },
           gaiaGraphNote:'"Look at both histograms side by side in your memory. Moon phase data: flat, uniform, no trend. Tidal height data: two tall clusters at the ends, shorter bars in the middle -- not uniform, not a single peak, but two distinct groups.\n\nSame graph type. Same general approach -- sort values into bins, draw touching bars, read the shape, name the trend. Completely different shapes because the data is measuring completely different phenomena.\n\nThis is what histograms are for. They show you the shape of the distribution -- where values pile up, where they are sparse. When the shape is flat, the cycle is consistent. When the shape has clusters, something is pulling the data toward certain values. Your job as a scientist is to read the shape and ask: why does the data look like this?\n\nFor my advanced crew members: statisticians call a shape with two clusters bimodal. You will see this shape again. Remember it."',
           graphQuestions:[
-            '1. Sort the 132 tidal height values into 8 bins (0-40, 41-80, 81-120, 121-160, 161-200, 201-240, 241-280, 281-320). Count the values in each bin and build your histogram. Remember: bars must touch.',
-            '2. Describe the shape of this histogram and name the trend. Where are the tallest bars? Where are the shortest? How is this shape different from the Moon phase histogram from Day 12?',
-            '3. Why does tidal height data produce this shape? Why do the lowest and highest height ranges have more observations than the middle ranges? Connect your answer to what you know about how tides move.',
-            '4. The Moon phase histogram was uniform. This histogram has two clusters. Both are histograms of data from the same Earth-Moon-Sun system. Why do they have such different shapes?',
-            '5. If you collected tidal data during only a week of spring tides, how would your histogram look different from one collected during only neap tides? Use what you know about spring and neap tides to explain.'
+            '1. Follow Steps 1-5 on the screen. Sort all 24 tidal height values into the 6 bins with tally marks, check your tally, then draw your histogram. Remember: bars must touch.',
+            '2. Describe the shape of your histogram and name the trend. Where are the tallest bars? Where are the shortest?',
+            '3. Look at your histogram. Was the tide more often high or low, or in between? What does that tell you about how the tide spends its time?',
+            '4. The Moon phase histogram from Day 12 was flat. How is this histogram different from it?',
+            '5. Look back at the prediction you wrote at the start. Was it right? What shape did you expect, and what shape did you get?'
           ],
-          shortDayNote:'Short day: Do questions 1 and 2 only. Building the histogram and describing the shape is the core skill. The comparison to the Moon phase histogram (question 4) can happen verbally. Save questions 3 and 5 for warm-up next class.',
+          shortDayNote:'Short day: Do questions 1 and 2 only. Building the histogram and describing the shape is the core skill. The comparison to the Moon phase histogram can happen verbally. Save questions 3-5 for warm-up next class. Optional discussion (not on the student screen): why do the highest and lowest bins have more values than the middle (the tide lingers at the highs and lows and moves quickly through the middle), why do the Moon and tide data give different shapes, and how would spring versus neap tides change the histogram.',
           noChoice:true
         },
 
@@ -3499,7 +3439,9 @@ function renderGraphContent(c) {
         h += renderOceanBoxWhiskerSVG();
         h += '</div></div>';
       }
-      if (c.showHistogramReveal) {
+      if (c.showHistogramReveal && c.histogramSteps) {
+        h += renderHistogramSteps(c);
+      } else if (c.showHistogramReveal) {
         h += '<div id="hist-reveal" style="margin-top:12px"><button onclick="document.getElementById(\'hist-answer\').style.display=\'block\';this.style.display=\'none\'" style="font-family:var(--font-mono);font-size:11px;background:rgba(0,229,204,0.08);border:1px solid var(--accent-dim);color:var(--accent);padding:8px 16px;border-radius:4px;cursor:pointer">&gt; Reveal Histogram</button><div id="hist-answer" style="display:none;margin-top:12px">';
         h += renderRevealHistogram(c);
         h += '</div></div>';
@@ -3916,13 +3858,74 @@ function renderHistogramSVG(gd) {
   svg+='</svg>';return svg;
 }
 
+
+// Guided histogram steps (Leg 2 Days 12 and 15). Config lives in c.histogramSteps:
+// {edges:[[lo,hi],...], unit:'%', yMax:8, example:2, xTitle:'...', first:true}
+function histCfg(c) { return c.histogramSteps || null; }
+function histEdges(c) {
+  var cfg = histCfg(c);
+  if (cfg) return cfg.edges.map(function(e){ return [e[0], e[1], e[0]+'-'+e[1]+cfg.unit]; });
+  return [[0,40,'0-40 cm'],[41,80,'41-80 cm'],[81,120,'81-120 cm'],[121,160,'121-160 cm'],[161,200,'161-200 cm'],[201,240,'201-240 cm'],[241,280,'241-280 cm'],[281,320,'281-320 cm']];
+}
+function histBtn(id, label) {
+  return '<button onclick="document.getElementById(\''+id+'\').style.display=\'block\';this.style.display=\'none\'" style="font-family:var(--font-mono);font-size:11px;background:rgba(0,229,204,0.08);border:1px solid var(--accent-dim);color:var(--accent);padding:8px 16px;border-radius:4px;cursor:pointer">&gt; '+label+'</button>';
+}
+function histStepBox(num, title, body) {
+  return '<div style="background:var(--bg-card2);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:6px;padding:12px 14px;margin:12px 0"><div style="font-family:var(--font-mono);font-size:11px;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px">Step '+num+' - '+title+'</div><div style="font-family:var(--font-body);font-size:18px;color:var(--text-primary);line-height:1.6">'+body+'</div></div>';
+}
+function histTally(n) {
+  var t='', g=Math.floor(n/5), r=n%5, i;
+  for (i=0;i<g;i++) t+='<span style="text-decoration:line-through;text-decoration-thickness:2px;margin-right:10px">||||</span>';
+  if (r) t+='<span>'+new Array(r+1).join('|')+'</span>';
+  return t;
+}
+function renderHistogramStartSVG(c, counts) {
+  var cfg=histCfg(c), edges=histEdges(c), nb=edges.length, ex=cfg.example||0;
+  var W=560,H=270,padL=48,padB=56,padT=26,padR=14,chartW=W-padL-padR,chartH=H-padT-padB,binW=chartW/nb,axisMax=cfg.yMax,i,svg;
+  var fs=nb>6?11:12;
+  svg='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:560px;display:block;margin:8px auto">';
+  svg+='<text x="12" y="'+(padT+chartH/2)+'" font-family="Share Tech Mono,monospace" font-size="11" fill="rgba(255,255,255,0.5)" text-anchor="middle" transform="rotate(-90,12,'+(padT+chartH/2)+')">Number of values</text>';
+  for (i=0;i<=axisMax;i+=2){var yy=padT+chartH*(1-i/axisMax);svg+='<line x1="'+padL+'" y1="'+yy.toFixed(1)+'" x2="'+(W-padR)+'" y2="'+yy.toFixed(1)+'" stroke="rgba(255,255,255,0.08)"/><text x="'+(padL-6)+'" y="'+(yy+4).toFixed(1)+'" font-family="Share Tech Mono,monospace" font-size="11" fill="rgba(255,255,255,0.55)" text-anchor="end">'+i+'</text>';}
+  for (i=0;i<nb;i++){
+    var x=padL+binW*i;
+    if (i<ex){var bh=(counts[i]/axisMax)*chartH;svg+='<rect x="'+x.toFixed(1)+'" y="'+(padT+chartH-bh).toFixed(1)+'" width="'+binW.toFixed(1)+'" height="'+bh.toFixed(1)+'" fill="'+(i%2===0?'#00e5cc':'#009988')+'" opacity="0.82"/><text x="'+(x+binW/2).toFixed(1)+'" y="'+(padT+chartH-bh-4).toFixed(1)+'" font-family="Share Tech Mono,monospace" font-size="12" fill="#ffffff" text-anchor="middle">'+counts[i]+'</text>';}
+    else svg+='<rect x="'+x.toFixed(1)+'" y="'+padT+'" width="'+binW.toFixed(1)+'" height="'+chartH+'" fill="none" stroke="rgba(255,255,255,0.12)" stroke-dasharray="4 4"/>';
+    svg+='<text x="'+(x+binW/2).toFixed(1)+'" y="'+(padT+chartH+16)+'" font-family="Share Tech Mono,monospace" font-size="'+fs+'" fill="rgba(255,255,255,0.7)" text-anchor="middle">'+edges[i][2]+'</text>';
+  }
+  var rest=nb-ex;
+  svg+='<text x="'+(padL+binW*(ex+rest/2)).toFixed(1)+'" y="'+(padT+chartH/2).toFixed(1)+'" font-family="Share Tech Mono,monospace" font-size="13" fill="rgba(255,255,255,0.45)" text-anchor="middle">You draw bars '+(ex+1)+'-'+nb+'</text>';
+  svg+='<line x1="'+padL+'" y1="'+padT+'" x2="'+padL+'" y2="'+(padT+chartH)+'" stroke="rgba(255,255,255,0.3)"/><line x1="'+padL+'" y1="'+(padT+chartH)+'" x2="'+(W-padR)+'" y2="'+(padT+chartH)+'" stroke="rgba(255,255,255,0.3)"/>';
+  svg+='<text x="'+(W/2)+'" y="'+(H-6)+'" font-family="Share Tech Mono,monospace" font-size="11" fill="rgba(255,255,255,0.5)" text-anchor="middle">'+cfg.xTitle+'</text></svg>';
+  return svg;
+}
+function renderHistogramSteps(c) {
+  var cfg=histCfg(c), vals=(c.graphData.bars||[]).map(function(b){return +b.value;}), N=vals.length;
+  var edges=histEdges(c), nb=edges.length, ex=cfg.example||0, h='';
+  var counts=edges.map(function(e){return vals.filter(function(v){return v>=e[0]&&v<=e[1];}).length;});
+  h+=histStepBox(1,'Predict first','Look at the '+N+' values above. They are in no order. <b>Before you sort anything, predict the shape of the histogram.</b> '+cfg.predictHint+' Write your prediction on your paper. You will check it at the end.');
+  var t='<table style="border-collapse:collapse;margin:8px 0;font-family:var(--font-mono);font-size:15px;color:var(--text-primary)"><tr>';
+  var perRow=Math.ceil(nb/(nb>4?2:1));
+  edges.forEach(function(e,i){t+='<td style="border:1px solid var(--border-bright);padding:6px 10px;text-align:center">'+e[2]+'</td>'+((i+1)%perRow===0&&i<nb-1?'</tr><tr>':'');});
+  t+='</tr></table>';
+  h+=histStepBox(2,'Set up the bins','A histogram groups values into <b>bins</b>. A bin is a range of values. Today there are '+nb+' bins:'+t+'Every value belongs in exactly one bin. For example, '+edges[0][1]+' goes in '+edges[0][2]+' and '+edges[1][0]+' goes in '+edges[1][2]+'.');
+  h+=histStepBox(3,'Sort every value','On your paper, make a table with the '+nb+' bins down the side. Go through the '+N+' values <b>one at a time</b>. For each value, find its bin and make one tally mark (|). Make every fifth mark a slash across the first four. Cross off each value as you go so you do not skip or repeat any. When you are done, count the tally marks in each bin.');
+  h+='<div id="hist-tally-reveal" style="margin:12px 0">'+histBtn('hist-tally','Check Your Tally Marks');
+  h+='<div id="hist-tally" style="display:none;margin-top:12px"><div style="font-family:var(--font-body);font-size:18px;color:var(--text-primary);margin-bottom:6px">Step 4 - Check your tally marks. Your counts should match these. If one does not, find the values you missed.</div>';
+  h+='<table style="border-collapse:collapse;width:100%;max-width:560px;font-family:var(--font-mono);font-size:16px;color:var(--text-primary)"><tr style="color:var(--accent)"><td style="padding:6px 10px;border-bottom:1px solid var(--border-bright)">Bin</td><td style="padding:6px 10px;border-bottom:1px solid var(--border-bright)">Tally</td><td style="padding:6px 10px;border-bottom:1px solid var(--border-bright);text-align:right">Count</td></tr>';
+  var total=0;
+  edges.forEach(function(e,i){var n=counts[i];total+=n;h+='<tr><td style="padding:6px 10px;border-bottom:1px solid var(--border)">'+e[2]+'</td><td style="padding:6px 10px;border-bottom:1px solid var(--border);font-size:20px;letter-spacing:2px">'+(n?histTally(n):'<span style="color:var(--text-dim)">(none)</span>')+'</td><td style="padding:6px 10px;border-bottom:1px solid var(--border);text-align:right">'+n+'</td></tr>';});
+  h+='<tr><td style="padding:6px 10px;color:var(--accent)">Total</td><td></td><td style="padding:6px 10px;text-align:right;color:var(--accent)">'+total+'</td></tr></table></div></div>';
+  var draw='1. Draw a horizontal line (the x-axis). Write the '+nb+' bins along it, side by side, in order.<br>2. Draw a vertical line (the y-axis). Label it "Number of values" and number it from 0 up to '+cfg.yMax+'.<br>3. For each bin, draw a bar as wide as the bin and as tall as its count.';
+  if (ex) draw+=' Example below: bin '+edges[0][2]+' has a count of '+counts[0]+', so its bar goes up to '+counts[0]+'.'+(ex>1?' Bin '+edges[1][2]+' has a count of '+counts[1]+'.':'');
+  draw+='<br>4. <b>The bars touch.</b> Leave no gaps between them. If a bin has a count of 0, leave that space empty.<br>5. '+(ex?'Now draw bars '+(ex+1)+' through '+nb+' yourself.':'Draw all '+nb+' bars yourself, the same way you did on Day 12.');
+  h+=histStepBox(5,'Draw the histogram',draw+(ex?renderHistogramStartSVG(c,counts):''));
+  h+='<div id="hist-reveal" style="margin:12px 0">'+histBtn('hist-answer','Reveal Histogram')+'<div id="hist-answer" style="display:none;margin-top:12px">'+renderRevealHistogram(c)+'</div></div>';
+  return h;
+}
+
 function renderRevealHistogram(c) {
-  const kind = c.showHistogramReveal;
   const vals = (c.graphData.bars || []).map(b => +b.value);
-  const edges = kind === 'moon'
-    ? [[0,12,'0-12%'],[13,25,'13-25%'],[26,37,'26-37%'],[38,50,'38-50%'],[51,62,'51-62%'],[63,75,'63-75%'],[76,87,'76-87%'],[88,100,'88-100%']]
-    : [[0,40,'0-40 cm'],[41,80,'41-80 cm'],[81,120,'81-120 cm'],[121,160,'121-160 cm'],[161,200,'161-200 cm'],[201,240,'201-240 cm'],[241,280,'241-280 cm'],[281,320,'281-320 cm']];
-  const bins = edges.map(e => ({ label: e[2], count: vals.filter(v => v >= e[0] && v <= e[1]).length }));
+  const bins = histEdges(c).map(e => ({ label: e[2], count: vals.filter(v => v >= e[0] && v <= e[1]).length }));
   return renderHistogramSVG({ bins: bins, yLabel: 'Number of values' });
 }
 
